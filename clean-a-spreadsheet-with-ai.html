@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E6BVG7FSB2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  if (['rushlo.com', 'www.rushlo.com'].includes(window.location.hostname)) {
+    gtag('js', new Date());
+    gtag('config', 'G-E6BVG7FSB2');
+  }
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#031d31">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>How to Clean Up a Spreadsheet With AI Without Changing the Numbers | JBR</title>
+<meta name="description" content="Use a small example to standardize messy spreadsheet rows while preserving leading zeros, flagging ambiguous entries, and checking totals.">
+<link rel="canonical" href="https://rushlo.com/clean-a-spreadsheet-with-ai.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="JBR">
+<meta property="og:title" content="How to Clean Up a Spreadsheet With AI Without Changing the Numbers | JBR">
+<meta property="og:description" content="Use a small example to standardize messy spreadsheet rows while preserving leading zeros, flagging ambiguous entries, and checking totals.">
+<meta property="og:url" content="https://rushlo.com/clean-a-spreadsheet-with-ai.html">
+<meta property="og:image" content="https://rushlo.com/assets/images/meeting-1600.webp">
+<meta property="og:image:alt" content="Colleagues review notes at a worktable">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/site.css?v=20261021-audit">
+<link rel="stylesheet" href="assets/insight-guides.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to Clean Up a Spreadsheet With AI Without Changing the Numbers",
+      "description": "Use a small example to standardize messy spreadsheet rows while preserving leading zeros, flagging ambiguous entries, and checking totals.",
+      "image": [
+        "https://rushlo.com/assets/images/meeting-1600.webp"
+      ],
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "author": {
+        "@type": "Person",
+        "@id": "https://rushlo.com/about.html#josh-rushlo",
+        "name": "Josh Rushlo",
+        "url": "https://rushlo.com/about.html#josh-rushlo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://rushlo.com/#organization",
+        "name": "JBR",
+        "url": "https://rushlo.com/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://rushlo.com/clean-a-spreadsheet-with-ai.html"
+      },
+      "articleSection": "Everyday AI for Small Business"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Insights",
+          "item": "https://rushlo.com/insights.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to Clean Up a Spreadsheet With AI Without Changing the Numbers",
+          "item": "https://rushlo.com/clean-a-spreadsheet-with-ai.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script defer src="assets/site.js?v=20261021-audit"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a><header class="header"><div class="wrap nav"><a class="brand" href="/" aria-label="JBR home">JBR</a><button class="menu" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">☰</button><nav id="site-nav" class="links" aria-label="Primary navigation"><a href="/">Home</a><a href="services.html">Services</a><a href="about.html">About</a><a class="active" aria-current="page" href="insights.html">Insights</a><a class="btn" href="contact.html" data-inquiry-cta>Talk With Josh</a></nav></div></header>
+<main id="main">
+<!-- jbr-editorial slug=clean-a-spreadsheet-with-ai published=2026-12-01 -->
+<section class="section white">
+<article class="wrap article">
+<div class="eyebrow">Insights / Everyday AI for Small Business</div>
+<h1>How to Clean Up a Spreadsheet With AI Without Changing the Numbers</h1>
+<div class="article-meta article-byline">By <a href="about.html#josh-rushlo">Josh Rushlo</a> · JBR Insights · Everyday AI for Small Business · <time datetime="2026-12-01">December 1, 2026</time></div>
+<figure class="article-figure">
+  <img fetchpriority="high" srcset="assets/images/meeting-800.webp 800w, assets/images/meeting-1600.webp 1600w" sizes="(max-width: 936px) calc(100vw - 36px), 900px" src="assets/images/meeting-1600.webp" alt="Colleagues review notes at a worktable" width="1600" height="800" decoding="async">
+</figure>
+<p>An office coordinator wants to know how many visitor badges to order for July. The sheet has the numbers, but people have entered building names three ways, one badge quantity says “two,” and a date could mean July 8 or August 7. You can use AI to propose a clean version in a few minutes. Keep the original so you can find out exactly what changed.</p>
+<p>Start by copying just the columns needed for the task into a scratch sheet. For a badge count, the tool doesn’t need anyone’s name, access code, or signature. Use fictitious rows to test the instructions first. Import request IDs as text so a value like <strong>0017</strong> keeps its leading zeros. If the sheet has already turned it into 17, check the original system before filling anything in.</p>
+
+<h2 id="worked-example">Clean four supply requests and check the totals</h2>
+<p>Here are four fictional entries as the office received them. The coordinator has confirmed that “North bldg” and “NORTH” both mean North, and that “S.” means South. The target period is July 2026.</p>
+<div class="guide-table wide" role="region" aria-label="Original visitor badge requests (scrollable table)" tabindex="0">
+<table>
+  <caption>Original visitor badge requests</caption>
+  <thead><tr><th scope="col">Request ID</th><th scope="col">Building</th><th scope="col">Needed on</th><th scope="col">Badges</th></tr></thead>
+  <tbody>
+    <tr><td>0017</td><td>North bldg</td><td>July 7, 2026</td><td>3</td></tr>
+    <tr><td>0021</td><td>NORTH</td><td>2026-07-09</td><td>two</td></tr>
+    <tr><td>0024</td><td>S.</td><td>07/08/2026</td><td>4</td></tr>
+    <tr><td>0029</td><td>South</td><td>July 10, 2026</td><td>1</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Give the AI the approved building names with the rows. Then ask for the cleanup.</p>
+<blockquote><p>Return one row per original request in the same order. Preserve the ID exactly as text. Apply my building-name mappings, convert spelled-out quantities to whole numbers, and write unambiguous dates as year-month-day. If a date has two plausible readings, show the original value and flag it for review. Give me separate totals for confirmed July badges and badges awaiting a date check.</p></blockquote>
+<div class="guide-table wide" role="region" aria-label="Expected result before asking the South office (scrollable table)" tabindex="0">
+<table>
+  <caption>Expected result before asking the South office</caption>
+  <thead><tr><th scope="col">Request ID</th><th scope="col">Building</th><th scope="col">Needed on</th><th scope="col">Badges</th></tr></thead>
+  <tbody>
+    <tr><td>0017</td><td>North</td><td>2026-07-07</td><td>3</td></tr>
+    <tr><td>0021</td><td>North</td><td>2026-07-09</td><td>2</td></tr>
+    <tr><td>0024</td><td>South</td><td>07/08/2026 · Review</td><td>4</td></tr>
+    <tr><td>0029</td><td>South</td><td>2026-07-10</td><td>1</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>Do one check in the spreadsheet itself</h2>
+<p>Count the rows, compare the IDs character for character, then sum the quantities in the spreadsheet. All four requests should still be there. Three confirmed July requests add up to six badges. Four more badges sit on the row with the ambiguous date. Together they reconcile to ten badges requested across all dates.</p>
+<p>Now ask the South office which date they meant. If they confirm July 8, record that answer and raise the July count to ten. If they confirm August 7, July stays at six. A tidy-looking date is easy to trust, so leave the original alongside the cleaned copy until the person who understands the request signs off.</p>
+<p>If you’re looking for another low-risk place to practice, the supply-list exercise in <a class="inline-link" href="everyday-ai-for-small-business.html">five everyday AI tasks for a small business</a> uses the same habit of checking the result against the original.</p>
+<div class="author-note"><strong>About the author</strong><p><a class="inline-link" href="about.html#josh-rushlo">Josh Rushlo</a> is the founder of JBR. He brings more than 20 years of experience across sales leadership, wholesale and distribution, channel development, national accounts, account-team management, and commercial growth.</p></div>
+</article>
+</section>
+</main>
+<footer class="footer"><div class="wrap foot"><div class="foot-brand"><a class="brand" href="/">JBR</a><div>Strategic Advisory for Wholesale &amp; Distribution</div><small>Channels. People. Process. Execution.</small><div>Part of <a href="https://driftlessdigitalventures.com/">Driftless Digital Ventures</a>.</div></div><div class="foot-right"><nav aria-label="Footer navigation"><a href="/">Home</a><a href="services.html">Services</a><a href="about.html">About</a><a href="insights.html">Insights</a><a href="contact.html">Contact</a></nav><small>© 2026 JBR. All rights reserved.</small></div></div></footer>
+</body>
+</html>
